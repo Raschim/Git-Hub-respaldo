@@ -1,0 +1,20 @@
+/* ===================================================================
+ * Personalizador de Relojes — Admin Styles
+ * =================================================================== */
+
+.pr-admin-wrap {
+    max-width: 800px;
+}
+
+.pr-admin-title {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.pr-admin-desc {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
